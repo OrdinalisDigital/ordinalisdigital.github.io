@@ -23,6 +23,6 @@ Contact: ordinalistechnologies@gmail.com (email is the only contact channel). A 
 ## Optional
 
 - [About: purpose, vision, mission and values](https://ordinalisdigital.github.io/about.html)
-- [How we use AI responsibly](https://ordinalisdigital.github.io/responsible-ai.html)
+- [Our approach to AI](https://ordinalisdigital.github.io/responsible-ai.html)
 - [Privacy notice](https://ordinalisdigital.github.io/privacy.html)
 - [YouTube](https://www.youtube.com/@ordinalisdigital), [Instagram](https://www.instagram.com/ordinalisdigital/), [TikTok](https://www.tiktok.com/@ordinalis.digital), [X](https://x.com/OrdinalisKE), [GitHub](https://github.com/OrdinalisDigital)
