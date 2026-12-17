@@ -1,0 +1,25 @@
+name: Apply library pages
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply new About, Responsible AI and Privacy pages
+        run: |
+          set -e
+          f=$(ls *.tgz 2>/dev/null | head -n 1 || true)
+          if [ -z "$f" ]; then echo "No bundle"; exit 0; fi
+          tar -xzf "$f"
+          python3 ordinalis-patch/apply.py
+          rm -rf ordinalis-patch
+          git rm -q "$f"
+          git config user.name "Ordinalis Digital"
+          git config user.email "ordinalistechnologies@gmail.com"
+          git add -A
+          git commit -m "Add About and Responsible AI pages, fuller privacy notice, footer links"
+          git push
