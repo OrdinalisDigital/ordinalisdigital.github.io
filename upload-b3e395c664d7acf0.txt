@@ -1,0 +1,26 @@
+# Ordinalis Digital
+
+> Ordinalis Digital builds AI assistants for WhatsApp and websites, time-saving AI tools, AI-powered apps and websites, and AI setup and training, for small and growing businesses, churches and schools, larger businesses, and creators. Based in Embu, Kenya, working with clients anywhere. A brand of Ordinalis Technologies Limited. Tagline: Put AI to work.
+
+Contact: ordinalistechnologies@gmail.com (email is the only contact channel). A project starts when a client emails the one job they want off their desk; we reply with what we would build, how long it takes and the price. Each project is priced after we understand the job.
+
+## Services
+
+- [AI assistants for WhatsApp, Instagram and websites](https://ordinalisdigital.github.io/#assistant): answers customers from the business's own prices, hours and policies; hands the chat to a person when unsure.
+- [AI tools that save time](https://ordinalisdigital.github.io/#reminders): booking reminders, payment follow-ups and weekly reports sent on time in approved wording.
+- [Found by AI](https://ordinalisdigital.github.io/#found-by-ai): setting up a Google profile and website so ChatGPT, Gemini and Google answer questions about the business correctly.
+- [AI-powered apps and websites](https://ordinalisdigital.github.io/#apps): apps and websites with an assistant built in that can listen, talk and help people.
+- [AI setup and training](https://ordinalisdigital.github.io/#training): setting up the AI tools staff use and training them in short sessions on their own work.
+
+## Work
+
+- [Case study: our own brand, built with AI](https://ordinalisdigital.github.io/work/ordinalis-digital.html): name, logo, Cobalt Night colours, five social profiles and this website, made with AI help and decided by a person.
+
+## Questions
+
+- [Frequently asked questions](https://ordinalisdigital.github.io/#questions): staff, clients outside Kenya, how a project starts, technical staff, cost.
+
+## Optional
+
+- [Privacy](https://ordinalisdigital.github.io/privacy.html)
+- [YouTube](https://www.youtube.com/@ordinalisdigital), [Instagram](https://www.instagram.com/ordinalisdigital/), [TikTok](https://www.tiktok.com/@ordinalis.digital), [X](https://x.com/OrdinalisKE), [GitHub](https://github.com/OrdinalisDigital)
