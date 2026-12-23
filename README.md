@@ -1,6 +1,6 @@
 # Ordinalis Digital website
 
-The portfolio website of **Ordinalis Digital**, an AI solutions company. Put AI to work.
+The portfolio website of **Ordinalis Digital**, a business technology brand. Make technology work for your business.
 
 - Plain HTML and CSS, no build step. Served by GitHub Pages from the `main` branch.
 - Brand rules: Cobalt Night colours, Poppins for headings, Fira Sans for text.
@@ -14,4 +14,4 @@ The portfolio website of **Ordinalis Digital**, an AI solutions company. Put AI 
 | `assets/` | Logo, mark and icons |
 | `404.html` | Page-not-found page |
 
-Ordinalis Digital is a brand of Ordinalis Technologies Limited. Based in Embu, Kenya. Working with clients anywhere.
+Based in Embu, Kenya.
