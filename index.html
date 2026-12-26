@@ -433,6 +433,7 @@ main :is(.wrap, .doc) > h1 + p { margin-top: clamp(14px, 2vw, 22px); }
   .frame__img[alt="The Ordinalis Digital logo"] { background:transparent !important; border-radius:0; }
 </style>
 <link rel="stylesheet" href="assets/brand-blue-hour-v06.css">
+<link rel="stylesheet" href="assets/product-showcase-v01.css">
 </head>
 <body>
 <!-- type: software (AI assistants and AI tools, sold as projects)
@@ -444,6 +445,7 @@ main :is(.wrap, .doc) > h1 + p { margin-top: clamp(14px, 2vw, 22px); }
     <a class="skip-link" href="#main">Skip to content</a>
     <a class="nav__logo" href="#top"><img src="assets/brand-lockup-light-v05.webp" alt="Ordinalis Digital" width="125" height="30"></a>
     <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#products">Products</a></div>
       <div class="nav__item">
         <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
@@ -495,7 +497,7 @@ main :is(.wrap, .doc) > h1 + p { margin-top: clamp(14px, 2vw, 22px); }
           <p class="hero3d__eyebrow"><span aria-hidden="true"></span>Put AI to work</p>
           <h1 id="hero-h">AI assistants and tools for <em>growing</em> businesses</h1>
           <p class="hero3d__lead">We build the assistant that answers your customers on WhatsApp and your website, and the tools that clear routine work off your desk. Hard questions go to a person.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="mailto:ordinalistechnologies@gmail.com?subject=A%20project%20for%20Ordinalis%20Digital">Email us about a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn hero3d__ghost" href="#services">See what we build</a></div>
+          <div class="btn-row"><a class="btn btn--primary" href="mailto:ordinalistechnologies@gmail.com?subject=A%20project%20for%20Ordinalis%20Digital">Email us about a project<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn hero3d__ghost" href="#products">See what we build</a></div>
           <p class="hero3d__proof">Based in Embu, Kenya. Working with clients anywhere.</p>
         </div>
         <div class="hero3d__stage is-example" data-hero3d role="img" aria-label="Example: the Ordinalis mark in 3D, with an assistant answering a customer on WhatsApp and a note that a late order was handed to the owner">
@@ -515,7 +517,80 @@ main :is(.wrap, .doc) > h1 + p { margin-top: clamp(14px, 2vw, 22px); }
     </div>
   </section>
 
-  <section class="section" id="assistant" aria-labelledby="assistant-h">
+    <section class="section" id="products" aria-labelledby="products-h">
+    <div class="wrap">
+      <div class="product-proof-head">
+        <div><span class="product-proof-kicker">Our products</span><h2 id="products-h">Software we’ve built. <span class="h-accent">Made for real work.</span></h2></div>
+        <p class="t-lead">Explore two products in development, built around the everyday work of Kenyan churches and property managers.</p>
+      </div>
+      <div class="product-proof-grid">
+        <article class="product-proof-card" aria-labelledby="sacrulux-h">
+          <p class="product-proof-status">Development preview · Church presentation</p>
+          <h3 class="product-proof-title" id="sacrulux-h">Sacrulux Production</h3>
+          <p class="product-proof-summary">A church presentation desk that puts scripture, worship slides, media and service cues together.</p>
+          <a class="btn product-proof-cta" href="mailto:ordinalistechnologies@gmail.com?subject=Enquiry%20about%20Sacrulux%20Production">Ask about Sacrulux</a>
+          <div class="product-gallery">
+            <figure>
+              <a href="assets/products/sacrulux-01.webp" target="_blank" rel="noopener" aria-label="Open full-size Scripture desk image (new tab)"><img src="assets/products/sacrulux-01.webp" alt="Sacrulux dark-mode Scripture workspace with an offline verse search and bilingual staged projection preview." loading="eager" decoding="async"></a>
+              <figcaption>Scripture desk · sample passage</figcaption>
+            </figure>
+            <div class="product-gallery-small">
+              <figure>
+                <a href="assets/products/sacrulux-02.webp" target="_blank" rel="noopener" aria-label="Open full-size Worship rehearsal chorus image (new tab)"><img src="assets/products/sacrulux-02.webp" alt="Sacrulux light-mode Worship workspace with original rehearsal chorus and synced virtual output preview." loading="eager" decoding="async"></a>
+                <figcaption>Worship · rehearsal chorus</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/products/sacrulux-03.webp" target="_blank" rel="noopener" aria-label="Open full-size Media background collection image (new tab)"><img src="assets/products/sacrulux-03.webp" alt="Sacrulux light-mode Media workspace showing original and public-domain background assets." loading="eager" decoding="async"></a>
+                <figcaption>Media · background collection</figcaption>
+              </figure>
+            </div>
+          </div>
+          <ul class="product-proof-list">
+            <li>Offline Bible lookup and scripture presentation.</li>
+            <li>Prepare media and organise service cues.</li>
+            <li>Designed to keep the presentation desk in control.</li>
+          </ul>
+          <p class="product-proof-note">Development preview. Output is virtual, not a physical projector or stream; live listening remains in development.</p>
+          <details class="product-proof-credits"><summary>Screenshot and source credits</summary><p>Local development fixture screenshots; a private profile label was masked. “Live” badges denote virtual local output. King James Version (<a href="https://ebible.org/details.php?id=eng-kjv2006">eBible source</a>; public domain outside the UK). Open Kiswahili Neno © 1984, 1989, 2009, 2015 Biblica, Inc., <a href="https://ebible.org/details.php?id=swhonen">eBible source</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Scripture wording unchanged. Media thumbnails: Church Sky Lancaster and Mountain Dawn, CC0 1.0 Wikimedia Commons; other sample assets are original silent Ordinalis designs. Worship text is original rehearsal material, not recorded music.</p></details>
+        </article>
+        <article class="product-proof-card" aria-labelledby="rent-h">
+          <p class="product-proof-status">Private pilot demo · Rental management</p>
+          <h3 class="product-proof-title" id="rent-h">Ordinalis Rent</h3>
+          <p class="product-proof-summary">A rental operations dashboard for landlords and agencies to understand rent, ledgers, maintenance and portfolio performance.</p>
+          <a class="btn product-proof-cta" href="mailto:ordinalistechnologies@gmail.com?subject=Enquiry%20about%20Ordinalis%20Rent">Ask about Ordinalis Rent</a>
+          <div class="product-gallery">
+            <figure>
+              <a href="assets/products/rent-04.webp" target="_blank" rel="noopener" aria-label="Open full-size illustrative business analytics image (new tab)"><img src="assets/products/rent-04.webp" alt="Illustrative business dashboard showing six months of seeded invoice and receipt analytics and plan distribution" loading="eager" decoding="async"></a>
+              <figcaption>Business analytics · illustrative data</figcaption>
+            </figure>
+            <div class="product-gallery-small rent-gallery">
+            <figure>
+              <a href="assets/products/rent-01.webp" target="_blank" rel="noopener" aria-label="Open full-size Landlord collections image (new tab)"><img src="assets/products/rent-01.webp" alt="Fictional rent collection overview showing confirmed and expected rent, outstanding balance and collection progress." loading="eager" decoding="async"></a>
+              <figcaption>Landlord collections</figcaption>
+            </figure>
+
+              <figure>
+                <a href="assets/products/rent-02.webp" target="_blank" rel="noopener" aria-label="Open full-size synthetic agency scale scenario image (new tab)"><img src="assets/products/rent-02.webp" alt="Synthetic agency scenario with four aggregate portfolio metrics, including fictional clients and managed units." loading="eager" decoding="async"></a>
+                <figcaption>Agency scale scenario</figcaption>
+              </figure>
+              <figure>
+                <a href="assets/products/rent-03.webp" target="_blank" rel="noopener" aria-label="Open full-size Resident service choices image (new tab)"><img src="assets/products/rent-03.webp" alt="Resident request categories including electricity, water, doors and locks, trash collection, maintenance and general enquiries." loading="eager" decoding="async"></a>
+                <figcaption>Resident service choices</figcaption>
+              </figure>
+            </div>
+          </div>
+          <ul class="product-proof-list">
+            <li>Track rent balances and payment records.</li>
+            <li>See occupancy, maintenance and portfolio reports.</li>
+            <li>Separate landlord, agency and resident workspaces.</li>
+          </ul>
+          <p class="product-proof-note">Fictional static pilot preview with illustrative figures, not customer records. Live payments are not enabled.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<section class="section" id="assistant" aria-labelledby="assistant-h">
     <div class="wrap">
       <div class="grid">
         <h2 id="assistant-h" class="span-5">One inbox for WhatsApp, Instagram and your website</h2>
