@@ -38,3 +38,7 @@
 @media(max-width:767px) {
  #products .rent-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+#products .product-proof-actions { display:flex; gap:12px; flex-wrap:wrap; align-items:center; margin:0 0 var(--s-5); }
+#products .product-proof-actions .product-proof-cta { margin:0; }
+#products .product-proof-actions .pilot-view-link { background:transparent!important; box-shadow:inset 0 0 0 1px #0B102A!important; }
+@media(max-width:767px) { #products .product-proof-actions .product-proof-cta { flex:1 1 100%; } }
