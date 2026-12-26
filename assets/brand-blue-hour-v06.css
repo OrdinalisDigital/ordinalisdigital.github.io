@@ -1,0 +1,14 @@
+/* CONCEPT 02 ONLY — Blue hour: atmospheric cool canvas, delicately warm glass-like planes. */
+:root { --p-bg:#D4DEEE; --p-surface:#E5EBF6; --p-ink:#0B102A; --p-muted:#455572; }
+html[data-ground="sky"] {--ground-bg:#E5E9F5;--ground-surface:#F8F3F6;--ground-ink:#0B102A;--ground-muted:#50566D;--ground-accent:#D7A5A2;}
+body {background:#D4DEEE;}
+.nav:not(.is-open) {background:#E3EAF6;}
+main > .section:not(.ground-inverse) {background:linear-gradient(135deg,#D4DEEE 0%,#E7EDF7 58%,#E0E7F4 100%);}
+main > .section.ground-surface:not(.ground-inverse) {background:linear-gradient(135deg,#DCE5F2 0%,#E8EDF6 58%,#E7EFF5 100%);}
+main > .section:not(.ground-inverse) .card:not(.card--open) {background:rgba(255,255,255,.78);box-shadow:0 12px 26px -22px #344A71;}
+#services .panel {background:radial-gradient(65% 90% at 100% 0%,#F3CFCB 0%,transparent 75%),linear-gradient(145deg,#E0E7F4 5%,#EBEDF6 54%,#F5DDE4 100%);}
+#services .card:nth-of-type(even) .panel {background:radial-gradient(55% 70% at 5% 0%,#F6D6D1 0%,transparent 90%),linear-gradient(145deg,#F4EEF3 0%,#E2E8F3 70%,#D8E4F1 100%);}
+#work .panel {background:linear-gradient(145deg,#F8ECE9,#F0DDE3 52%,#E0E5F2);}
+.hero3d__ghost {background:#EED5CF;color:#0B102A;box-shadow:inset 0 0 0 1px #F0D8D0;}
+.hero3d__ghost:hover {background:#F6E1D9;}
+main > .section:not(.ground-inverse) .btn:not(.btn--primary) {background:#EAD8DD;color:#0B102A;box-shadow:inset 0 0 0 1px #D8C2CA;}
